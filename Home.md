@@ -27,7 +27,7 @@ _npm install buffertools_
 
 _npm install bignum@0.6.2_
 
-_npm install _
+_npm install_
 
 **Symbolic link to frontend**
 
